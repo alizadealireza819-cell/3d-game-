@@ -1,0 +1,6 @@
+{
+  "name": "Islecraft",
+  "description": "Interactive 3D miniature island diorama where typed weather and landscape ideas come alive with trees, lighthouses, and boats in real time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
